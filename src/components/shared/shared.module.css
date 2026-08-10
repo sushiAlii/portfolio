@@ -26,6 +26,7 @@
 .ctaPrimary:hover {
   transform: translateY(-3px);
   box-shadow: var(--shadow-cta-hover);
+  color: #181716;
 }
 
 .ctaSecondary {
@@ -36,6 +37,7 @@
 .ctaSecondary:hover {
   transform: translateY(-3px);
   background: color-mix(in srgb, var(--pg-salmon) 12%, transparent);
+  color: var(--pg-ink);
 }
 
 .tag {
