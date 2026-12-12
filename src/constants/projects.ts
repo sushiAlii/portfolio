@@ -98,4 +98,15 @@ export const beltProjects: BeltProject[] = [
     technologies: ["Solidity", "ethers.js"],
     link: "https://sushi-wave.vercel.app/",
   },
+  {
+    id: 7,
+    name: "Sushi Paddock",
+    category: "F1",
+    pillAccent: "salmon",
+    width: 280,
+    description:
+      "A Formula 1 paddock tracker — view the latest F1 news, standings and schedules.",
+    technologies: ["React", "TypeScript", "Vite"],
+    link: "https://sushi-paddock.aliasgarlaut.com/",
+  },
 ];
