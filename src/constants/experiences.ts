@@ -21,7 +21,7 @@ export const experiences: Experience[] = [
     company: Company.HCL_SOFTWARE,
     logo: "/experiences/hcl-logo.jpeg",
     position: "Senior Software Engineer",
-    tenure: "Jan 2025 — Present",
+    tenure: "Jan 2026 — Present",
     description:
       "Part of the R&D team building experimental, bleeding-edge applications and technologies.",
     technologies: ["Rust", "Dioxus", "Lit", "JavaScript"],
